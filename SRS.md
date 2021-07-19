@@ -10,7 +10,7 @@
 |Upload|U|
 |BestMusic|BM|
 
-| 프로젝트 명 | OnlineMask |
+| 프로젝트 명 | OnlineMaskSinger |
 |-----------|---------|
 
 | 버전 | 작성자 | 작성 일자 |
